@@ -9,7 +9,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** AIML / First Year (Division F)
 - **Academic Year:** 2026-2027
-- **GitHub:** https://github.com/arpitvathare30-boop/PPS-Self-Learning
+- **GitHub:** https://github.com/Aaryagondhali/PPS-Self-Learning.git
 
 ## 📁 Repository Structure
 - `assignment1_a.c` - Syntax error fix (missing `;` and `&`)
